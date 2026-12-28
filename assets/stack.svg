@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-labelledby="t d">
+<title id="t">Tech stack</title>
+<desc id="d">Tech stack. languages: Python, TypeScript, JavaScript, Java, Kotlin. back-end: Django, FastAPI, Node.js, Celery, Spring Boot. gen-ai: LangChain, LangGraph, Gemini, OpenAI, RAG. databases: PostgreSQL, MySQL, MongoDB, Redis, Neo4j. cloud: AWS, GCP, Docker, Linux, GitHub Actions. front-end: React, Next.js, Tailwind CSS.</desc>
+<style>
+@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
+text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+<path d="M16 -40V440M864 -40V440" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="400" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="400" fill="url(#grid)"/>
+<text x="52" y="44" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".8" style="font-size:20px">~/</text>
+<text x="52" y="44" font-weight="700" style="font-size:20px"><tspan class="cy">~/</tspan><tspan class="wh">stack</tspan></text>
+<text x="828" y="44" text-anchor="end" letter-spacing="2" fill="#6e7681" style="font-size:12px">// 05</text>
+<line x1="52" y1="58" x2="828" y2="58" stroke="#00d9ff" stroke-opacity=".4"/>
+<line x1="52" y1="58" x2="172" y2="58" stroke="#00d9ff" stroke-width="2"/>
+<line x1="52" y1="58" x2="172" y2="58" stroke="#00d9ff" stroke-width="3" filter="url(#g)"/>
+<g class="ln" style="animation-delay:.15s"><text x="52" y="96" class="dim"><tspan class="gr">$</tspan> scan --loadout --top-level</text></g>
+<g class="ln" style="animation-delay:0.25s">
+<text x="52" y="146" class="dim" style="font-size:13px">languages</text>
+<text x="156" y="146" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="126" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 134V126H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="146" font-weight="700" class="cy" style="font-size:13px">Python</text>
+<rect x="258.8" y="126" width="104.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M258.8 134V126H266.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="271.8" y="146" font-weight="700" class="cy" style="font-size:13px">TypeScript</text>
+<rect x="372.8" y="126" width="104.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M372.8 134V126H380.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="385.8" y="146" font-weight="700" class="cy" style="font-size:13px">JavaScript</text>
+<rect x="486.8" y="126" width="57.2" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M486.8 134V126H494.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="499.8" y="146" font-weight="700" class="cy" style="font-size:13px">Java</text>
+<rect x="554.0" y="126" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M554.0 134V126H562.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="567.0" y="146" font-weight="700" class="cy" style="font-size:13px">Kotlin</text>
+</g>
+<g class="ln" style="animation-delay:0.35s">
+<text x="52" y="190" class="dim" style="font-size:13px">back-end</text>
+<text x="156" y="190" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="170" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 178V170H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="190" font-weight="700" class="cy" style="font-size:13px">Django</text>
+<rect x="258.8" y="170" width="80.6" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M258.8 178V170H266.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="271.8" y="190" font-weight="700" class="cy" style="font-size:13px">FastAPI</text>
+<rect x="349.4" y="170" width="80.6" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M349.4 178V170H357.4" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="362.4" y="190" font-weight="700" class="cy" style="font-size:13px">Node.js</text>
+<rect x="440.0" y="170" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M440.0 178V170H448.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="453.0" y="190" font-weight="700" class="cy" style="font-size:13px">Celery</text>
+<rect x="522.8" y="170" width="111.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M522.8 178V170H530.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="535.8" y="190" font-weight="700" class="cy" style="font-size:13px">Spring Boot</text>
+</g>
+<g class="ln" style="animation-delay:0.45s">
+<text x="52" y="234" class="dim" style="font-size:13px">gen-ai</text>
+<text x="156" y="234" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="214" width="96.2" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 222V214H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="234" font-weight="700" class="cy" style="font-size:13px">LangChain</text>
+<rect x="282.2" y="214" width="96.2" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M282.2 222V214H290.2" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="295.2" y="234" font-weight="700" class="cy" style="font-size:13px">LangGraph</text>
+<rect x="388.4" y="214" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M388.4 222V214H396.4" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="401.4" y="234" font-weight="700" class="cy" style="font-size:13px">Gemini</text>
+<rect x="471.2" y="214" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M471.2 222V214H479.2" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="484.2" y="234" font-weight="700" class="cy" style="font-size:13px">OpenAI</text>
+<rect x="554.0" y="214" width="49.4" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M554.0 222V214H562.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="567.0" y="234" font-weight="700" class="cy" style="font-size:13px">RAG</text>
+</g>
+<g class="ln" style="animation-delay:0.55s">
+<text x="52" y="278" class="dim" style="font-size:13px">databases</text>
+<text x="156" y="278" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="258" width="104.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 266V258H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="278" font-weight="700" class="cy" style="font-size:13px">PostgreSQL</text>
+<rect x="290.0" y="258" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M290.0 266V258H298.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="303.0" y="278" font-weight="700" class="cy" style="font-size:13px">MySQL</text>
+<rect x="365.0" y="258" width="80.6" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M365.0 266V258H373.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="378.0" y="278" font-weight="700" class="cy" style="font-size:13px">MongoDB</text>
+<rect x="455.6" y="258" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M455.6 266V258H463.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="468.6" y="278" font-weight="700" class="cy" style="font-size:13px">Redis</text>
+<rect x="530.6" y="258" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M530.6 266V258H538.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="543.6" y="278" font-weight="700" class="cy" style="font-size:13px">Neo4j</text>
+</g>
+<g class="ln" style="animation-delay:0.65s">
+<text x="52" y="322" class="dim" style="font-size:13px">cloud</text>
+<text x="156" y="322" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="302" width="49.4" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 310V302H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="322" font-weight="700" class="cy" style="font-size:13px">AWS</text>
+<rect x="235.4" y="302" width="49.4" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M235.4 310V302H243.4" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="248.4" y="322" font-weight="700" class="cy" style="font-size:13px">GCP</text>
+<rect x="294.8" y="302" width="72.8" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M294.8 310V302H302.8" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="307.8" y="322" font-weight="700" class="cy" style="font-size:13px">Docker</text>
+<rect x="377.6" y="302" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M377.6 310V302H385.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="390.6" y="322" font-weight="700" class="cy" style="font-size:13px">Linux</text>
+<rect x="452.6" y="302" width="135.2" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M452.6 310V302H460.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="465.6" y="322" font-weight="700" class="cy" style="font-size:13px">GitHub Actions</text>
+</g>
+<g class="ln" style="animation-delay:0.75s">
+<text x="52" y="366" class="dim" style="font-size:13px">front-end</text>
+<text x="156" y="366" class="cy" style="font-size:13px">›</text>
+<rect x="176.0" y="346" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M176.0 354V346H184.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="189.0" y="366" font-weight="700" class="cy" style="font-size:13px">React</text>
+<rect x="251.0" y="346" width="80.6" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M251.0 354V346H259.0" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="264.0" y="366" font-weight="700" class="cy" style="font-size:13px">Next.js</text>
+<rect x="341.6" y="346" width="119.6" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
+<path d="M341.6 354V346H349.6" fill="none" stroke="#00d9ff" stroke-width="2"/>
+<text x="354.6" y="366" font-weight="700" class="cy" style="font-size:13px">Tailwind CSS</text>
+</g>
+<path d="M16 0V400M864 0V400" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>
