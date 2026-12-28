@@ -23,13 +23,14 @@ def days(n):
 def stats_alt(d):
     since = datetime.date.fromisoformat(d["created_at"][:10])
     langs = sorted(d["languages"].items(), key=lambda kv: -kv[1])[:5]
-    parts = [f'{d["stars"]} total stars',
+    parts = [f'{d["stars"]} total star' + ("" if d["stars"] == 1 else "s"),
              (f'{d["contributions_year"]} contributions in {d["year"]}, {d["contributions_all"]} all time'
               if "contributions_year" in d else f'{d["commits_year"]} commits in {d["year"]}, {d["commits_all"]} all time'),
              f'{d["prs"]} pull requests ({d["prs_merged"]} merged)',
              f'current streak {days(d["streak_current"])}, longest {days(d["streak_longest"])}',
              f'{d["followers"]} followers', f'{d.get("repo_count", 0)} public repos',
              f'member since {since:%B %Y}']
+    parts = [x for x in parts if not x.startswith(("0 total", "0 pull requests", "0 followers"))]
     text = "Stats: " + "; ".join(parts) + ". Top languages: " + ", ".join(k for k, _ in langs) + "."
     return html.escape(text, quote=True)
 
