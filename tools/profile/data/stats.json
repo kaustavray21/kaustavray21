@@ -64,10 +64,9 @@
     "pad-bridge": 0,
     "custom-linux-cleaner": 0,
     "invitee-sponsor": 0,
-    "kaustavray21": 0,
-    "saha-bakery-website": 0
+    "kaustavray21": 0
   },
-  "repo_count": 60,
+  "repo_count": 59,
   "languages": {
     "Python": 2010721,
     "Jupyter Notebook": 884440,
@@ -86,11 +85,11 @@
     "Ruby": 151
   },
   "year": 2027,
-  "commits_year": 9,
-  "commits_all": 865,
-  "contributions_year": 10,
-  "contributions_all": 1165,
+  "commits_year": 11,
+  "commits_all": 867,
+  "contributions_year": 167,
+  "contributions_all": 1322,
   "streak_current": 2,
   "streak_longest": 7,
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
